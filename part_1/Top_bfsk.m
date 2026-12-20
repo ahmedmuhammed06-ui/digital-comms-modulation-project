@@ -1,4 +1,4 @@
-clear; clc; close all;
+clear; clc; 
 
 Eb = 1;
 EbN0_dB = 0:1:12;

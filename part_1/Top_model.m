@@ -1,4 +1,4 @@
-clear; clc; close all;
+clear; clc; 
 
 Eb = 1;
 bitsPerSymbol = 3;

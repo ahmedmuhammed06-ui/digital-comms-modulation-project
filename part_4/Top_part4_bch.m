@@ -1,4 +1,4 @@
-clear; clc; close all;
+clear; clc; 
 
 n = 255;
 k = 131;

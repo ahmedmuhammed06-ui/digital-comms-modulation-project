@@ -1,4 +1,4 @@
-clear; clc; close all;
+clear; clc; 
 
 Eb = 1;
 SNR_dB = 0:1:30;
