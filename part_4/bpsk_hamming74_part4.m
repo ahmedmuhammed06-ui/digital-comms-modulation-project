@@ -4,7 +4,7 @@
 %  Compatible with MATLAB R2015a (Uses 'encode'/'decode' if available,
 %  with automatic pure-MATLAB fallback if Communications Toolbox is absent)
 
-clear; clc; close all;
+clear; clc;
 
 %% 1. Simulation & (7,4) Hamming Code Parameters
 n_code        = 7;                          % Codeword length n

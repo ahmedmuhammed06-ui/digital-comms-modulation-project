@@ -1,4 +1,4 @@
-clear; clc; close all;
+clear; clc; 
 rng(1);                                  % repeatable results
 
 EbNo_dB = 0:1:10;

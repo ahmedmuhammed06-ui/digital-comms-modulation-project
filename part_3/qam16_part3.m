@@ -3,7 +3,7 @@
 %  4 Scenarios: (Rayleigh Flat vs. Frequency-Selective) x (Uncoded vs. Rate-1/5 Coded)
 %  Compatible with MATLAB R2015a (No Toolboxes Required)
 
-clear; clc; close all;
+clear; clc;
 
 %% 1. OFDM & 16-QAM System Parameters
 N_fft          = 256;               % IFFT / FFT size (Item 4)

@@ -2,7 +2,7 @@
 %  16-QAM BER Performance over Rayleigh Flat Fading Channel
 %  Compatible with MATLAB R2015a (No Toolboxes Required)
 
-clear; clc; close all;
+clear; clc; 
 
 %% 1. Simulation Parameters
 k           = 4;                % Bits per 16-QAM symbol: log2(16) = 4
